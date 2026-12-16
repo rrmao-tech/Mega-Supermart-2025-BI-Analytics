@@ -75,6 +75,8 @@ python -m pip show pandas numpy matplotlib pillow ipython
 
 Run the notebook sequentially in Jupyter.
 
+Run the notebook sequentially in Jupyter.
+
 **Note:** The notebook visualises supplied analytical results; it does not independently connect to SQL Server or refresh query results. Validate outputs against the published report and dashboard.
 
 ## 6. Published KPI Control Totals
