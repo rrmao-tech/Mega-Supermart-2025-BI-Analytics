@@ -45,14 +45,14 @@ The project combines financial, commercial and workforce data to evaluate:
 | Weighted Absence Rate | 2.364% |
 | Revenue from CAD 500+ Transactions | 45.19% |
 
-### Executive Dashboard
+### Executive Management Dashboard
 
-![Mega Supermart Executive Dashboard](Mega_Supermart_2025_Executive_Dashboard_Colour.png)
+![Mega Supermart 2025 Executive Dashboard](Mega_Supermart_2025_Executive_Dashboard_Colour.png)
 
 The dashboard integrates financial, commercial and workforce KPIs to support management decision-making.
 
 **Key Management Priorities**
-- Protect gross margin and improve discount governance.
+- Protect gross margin and strengthen discount governance.
 - Identify high-profit product opportunities.
 - Evaluate high-value transaction segments.
 - Improve workforce efficiency and absence cost management.
@@ -81,7 +81,14 @@ A supporting Jupyter Notebook provides additional analytical exploration and vis
 - Workforce and operational efficiency analysis
 - Management insight and data-driven decision-making
 
-## 6. Repository Structure
+## 6. Repository Structure and Project Deliverables
+
+| Deliverable | Direct Link |
+|---|---|
+| Final BI Report | [View PDF](01_Mega_Supermart_2025_Improved_Final_BI_Report.pdf) |
+| Executive Dashboard | [View Dashboard](Mega_Supermart_2025_Executive_Dashboard_Colour.png) |
+| SQL Analytical Scripts | [Explore SQL Folder](02_SQL_Analysis/) |
+| Jupyter Notebook | [View Notebook](02_SQL_Analysis/Mega_Supermart_SQL_Visualisations.ipynb) |
 
 ```text
 Mega-Supermart-2025-BI-Analytics/
@@ -102,6 +109,11 @@ An independent portfolio project demonstrating the integration of senior financi
 **Core Competencies:**  
 FP&A | Financial Analysis | Business Analysis | SQL | Python | Power BI | Data Visualisation | Financial Reporting | Business Intelligence
 
-## Repository
+---
 
-[GitHub – Mega Supermart 2025 BI Analytics](https://github.com/rrmao-tech/Mega-Supermart-2025-BI-Analytics)
+### Project Repository
+
+[**GitHub – Mega Supermart 2025 | Business Intelligence & Financial Analytics**](https://github.com/rrmao-tech/Mega-Supermart-2025-BI-Analytics)
+
+*An independent portfolio project showcasing end-to-end financial analytics, technical capabilities and management-focused business insights.*
+
