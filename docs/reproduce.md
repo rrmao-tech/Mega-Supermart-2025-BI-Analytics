@@ -1,16 +1,16 @@
 # Reproduction Guide – Mega Supermart 2025 BI Analytics
 
-This guide documents the project structure, SQL execution workflow, Python environment and key validation checks for reviewing the published analysis.
+This guide documents the project structure, database requirements, SQL execution workflow, Python environment and validation checks for reviewing the published analysis.
 
 ## 1. Project Structure
 
 | File / Folder | Description |
 |---|---|
-| `01_Mega_Supermart_2025_Improved_Final_BI_Report.pdf` | Final BI report |
-| `executive_dashboard.png` | Executive dashboard |
-| `02_SQL_Analysis/` | 22 numbered SQL queries and Python notebook |
+| `01_Mega_Supermart_2025_Improved_Final_BI_Report.pdf` | Final Business Intelligence report |
+| `Mega_Supermart_2025_Executive_Dashboard_Colour.png` | Executive dashboard |
+| `02_SQL_Analysis/` | 22 numbered SQL queries and Python visualisation notebook |
 | `docs/reproduce.md` | Reproduction instructions |
-| `README.md` | Project overview and key findings |
+| `README.md` | Project overview, methodology and key findings |
 
 ## 2. Prerequisites
 
@@ -34,6 +34,8 @@ This guide documents the project structure, SQL execution workflow, Python envir
 
 Confirm that the required source and analytical tables exist before executing the queries, particularly `dbo.SalesLineItems_Fixed`.
 
+Use a test database when executing scripts that modify database objects.
+
 ## 4. SQL Execution Workflow
 
 The repository contains 22 numbered SQL queries, with Queries 05 and 06 combined.
@@ -47,11 +49,13 @@ The repository contains 22 numbered SQL queries, with Queries 05 and 06 combined
 
 Execute scripts in numerical order, subject to actual table and view dependencies. Confirm prerequisite objects exist before running dependent queries.
 
+Review query outputs and document any execution errors or discrepancies.
+
 ## 5. Python Environment
 
 **Notebook:** `02_SQL_Analysis/Mega_Supermart_SQL_Visualisations.ipynb`
 
-Verified dependencies:
+Verified dependencies and recorded versions:
 
 | Package | Recorded version |
 |---|---|
@@ -60,13 +64,19 @@ Verified dependencies:
 | Matplotlib | Not recorded |
 | Pillow | Not recorded |
 | IPython | Not recorded |
-
-Python version was not recorded.
+| Python | Not recorded |
 
 Install the required packages:
 
 ```bash
 python -m pip install pandas numpy matplotlib pillow ipython
+```
+
+Check the environment:
+
+```bash
+python --version
+python -m pip show pandas numpy matplotlib pillow ipython
 ```
 
 Run the notebook sequentially in Jupyter Notebook or JupyterLab.
@@ -88,9 +98,11 @@ Run the notebook sequentially in Jupyter Notebook or JupyterLab.
 | Weighted Absence Rate | 2.364% |
 | CAD 500+ Revenue Contribution | 45.19% |
 
-These figures are reference values, not proof of independent reproduction.
+These figures are published reference values, not proof of independent reproduction. Reconcile calculated results against the project definitions and allow for rounding differences.
 
 ## 7. Reconciliation Checklist
+
+Use this checklist when performing an independent reproduction.
 
 - [ ] Original source data and database objects confirmed.
 - [ ] SQL scripts executed successfully.
@@ -107,12 +119,13 @@ Only tick items after completing the corresponding tests.
 
 ## 8. Reproduction Record
 
-Record the following when performing an independent reproduction:
+Record the environment and results of each independent reproduction.
 
 | Item | Result |
 |---|---|
 | Test date | |
 | SQL Server version | |
+| SQL client and version | |
 | Python version | |
 | Package versions | |
 | Source data verified | |
@@ -120,9 +133,8 @@ Record the following when performing an independent reproduction:
 | Notebook execution | |
 | KPI reconciliation | |
 | Outstanding discrepancies | |
+| Reproduction outcome | Not yet independently verified |
 
-**Reproduction status:** The published report and dashboard are reference outputs. Independent reproduction should only be claimed after successfully executing the SQL workflow, running the notebook and reconciling the results.
+**Reproduction outcome:** Classify the result as successful, partially successful or unsuccessful based on actual execution and reconciliation evidence.
 
-**Documentation note:** Undocumented historical environment details are explicitly disclosed rather than assumed.
-
-
+**Documentation note:** Undocumented historical environment details are explicitly disclosed rather than assumed. The published report and dashboard are reference outputs; independent reproduction should only be claimed after successfully executing the SQL workflow, running the notebook and reconciling the results.
