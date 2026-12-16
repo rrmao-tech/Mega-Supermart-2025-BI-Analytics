@@ -1,134 +1,128 @@
-# Reproduction Guide — Mega Supermart 2025 BI Analytics
+# Reproduction Guide – Mega Supermart 2025 BI Analytics
 
-This guide outlines the project requirements, analytical workflow and validation procedures for the Mega Supermart 2025 Business Intelligence project.
-
-**Repository:** [Mega-Supermart-2025-BI-Analytics](https://github.com/rrmao-tech/Mega-Supermart-2025-BI-Analytics)
-
-**Technologies:** SQL | Python | Jupyter Notebook | Power BI | Excel
-
----
+This guide documents the project structure, SQL execution workflow, Python environment and key validation checks for reviewing the published analysis.
 
 ## 1. Project Structure
 
-| Deliverable | Description |
+| File / Folder | Description |
 |---|---|
-| `01_Mega_Supermart_2025_Improved_Final_BI_Report.pdf` | Final analytical report |
-| `executive_dashboard.png` | Executive dashboard preview |
-| `02_SQL_Analysis/` | 22 numbered analytical queries and Python notebook |
-| `README.md` | Project overview and KPI summary |
-| `docs/reproduce.md` | Reproduction guide |
+| `01_Mega_Supermart_2025_Improved_Final_BI_Report.pdf` | Final BI report |
+| `executive_dashboard.png` | Executive dashboard |
+| `02_SQL_Analysis/` | 22 numbered SQL queries and Python notebook |
+| `docs/reproduce.md` | Reproduction instructions |
+| `README.md` | Project overview and key findings |
 
-Queries 05 and 06 are consolidated into one SQL script.
+## 2. Prerequisites
 
-## 2. Requirements
+- Original source datasets used in the analysis.
+- Microsoft SQL Server (T-SQL compatible environment).
+- Database: `Mega_Supermart_Task2`.
+- SQL Server client.
+- Python and Jupyter Notebook or JupyterLab.
 
-A complete reproduction requires:
+**Limitation:** Original source-data files, import procedures, SQL Server version and SQL client version were not retained in the public repository. A complete independent rebuild therefore requires access to the original inputs.
 
-- Original Mega Supermart source dataset.
-- Compatible SQL database engine and client.
-- Python and Jupyter Notebook.
-- Python packages required by the visualisation notebook.
-- SQL scripts in `02_SQL_Analysis/`.
+## 3. Database Configuration
 
-**Environment note:** The original database version, SQL client, data-import procedure and exact Python dependency versions are not fully documented. These should be established from the original working environment. The original source dataset is not currently included in the public repository.
+| Setting | Documented value |
+|---|---|
+| Database engine | Microsoft SQL Server |
+| SQL dialect | T-SQL |
+| Database name | `Mega_Supermart_Task2` |
+| Schema | `dbo` |
+| SQL Server version | Not recorded |
 
-## 3. Setup and Execution
+Confirm that the required source and analytical tables exist before executing the queries, particularly `dbo.SalesLineItems_Fixed`.
 
-Clone the repository:
+## 4. SQL Execution Workflow
+
+The repository contains 22 numbered SQL queries, with Queries 05 and 06 combined.
+
+| Queries | Analytical purpose |
+|---|---|
+| 01–06 | Database inspection and data profiling |
+| 07–13 | Data quality and integrity validation |
+| 14–20 | Revenue, profitability, discounts and sales analysis |
+| 21–22 | Labour cost and absence efficiency analysis |
+
+Execute scripts in numerical order, subject to actual table and view dependencies. Confirm prerequisite objects exist before running dependent queries.
+
+## 5. Python Environment
+
+**Notebook:** `02_SQL_Analysis/Mega_Supermart_SQL_Visualisations.ipynb`
+
+Verified dependencies:
+
+| Package | Recorded version |
+|---|---|
+| Pandas | 2.3.3 |
+| NumPy | 2.3.5 |
+| Matplotlib | Not recorded |
+| Pillow | Not recorded |
+| IPython | Not recorded |
+
+Python version was not recorded.
+
+Install the required packages:
 
 ```bash
-git clone https://github.com/rrmao-tech/Mega-Supermart-2025-BI-Analytics.git
-cd Mega-Supermart-2025-BI-Analytics
+python -m pip install pandas numpy matplotlib pillow ipython
 ```
 
-### SQL workflow
+Run the notebook sequentially in Jupyter Notebook or JupyterLab.
 
-1. Import the original source data into the database.
-2. Verify table structures, data types and relationships.
-3. Review the 22 numbered SQL queries.
-4. Execute scripts in numerical order, subject to their actual dependencies.
-5. Review query outputs and investigate discrepancies.
+**Important:** The notebook uses supplied analytical result data for visualisation. It does not independently connect to SQL Server or refresh query results. Validate chart outputs against the published report and dashboard.
 
-The SQL analysis covers data quality, financial performance, product profitability, discount effectiveness, transaction analysis, store performance and workforce analytics.
+## 6. Published KPI Control Totals
 
-### Python workflow
-
-Open:
-
-`02_SQL_Analysis/Mega_Supermart_SQL_Visualisations.ipynb`
-
-Check Python and package versions:
-
-```bash
-python --version
-python -m pip freeze
-```
-
-Install Jupyter Notebook if necessary:
-
-```bash
-python -m pip install notebook
-```
-
-Install the additional packages required by the notebook, verify local file paths and database connections, and execute the notebook cells in order.
-
-## 4. Published KPI Control Totals
-
-The following published results serve as reference values for analytical validation.
-
-| KPI | Published Result |
+| KPI | Published result |
 |---|---:|
 | Gross Sales | CAD 123.36M |
 | Discounts | CAD 2.24M |
 | Net Revenue | CAD 121.12M |
-| Cost of Goods Sold (COGS) | CAD 76.82M |
+| COGS | CAD 76.82M |
 | Gross Profit | CAD 44.30M |
-| Gross Profit Margin | 36.58% |
+| Gross Margin | 36.58% |
 | Transactions | 426,130 |
 | Employees | 1,200 |
 | Weighted Absence Rate | 2.364% |
-| Revenue Contribution from CAD 500+ Transactions | 45.19% |
+| CAD 500+ Revenue Contribution | 45.19% |
 
-### Financial reconciliation
+These figures are reference values, not proof of independent reproduction.
 
-- Net Revenue = Gross Sales − Discounts
-- Gross Profit = Net Revenue − COGS
-- Gross Profit Margin = Gross Profit ÷ Net Revenue × 100
+## 7. Reconciliation Checklist
 
-Particular attention should be given to:
+- [ ] Original source data and database objects confirmed.
+- [ ] SQL scripts executed successfully.
+- [ ] Data quality and integrity checks completed.
+- [ ] Gross Sales less Discounts reconciles to Net Revenue.
+- [ ] Net Revenue less COGS reconciles to Gross Profit.
+- [ ] Gross Margin and transaction counts reconciled.
+- [ ] Employee and absence metrics validated.
+- [ ] Queries 15, 21 and 22 independently verified.
+- [ ] Notebook outputs reconciled with the published dashboard and report.
+- [ ] Discrepancies documented and resolved.
 
-- **Query 15:** Business unit profitability.
-- **Query 21:** Estimated labour cost.
-- **Query 22:** Absence and labour cost efficiency.
+Only tick items after completing the corresponding tests.
 
-## 5. Validation Checklist
+## 8. Reproduction Record
 
-- [ ] Original source data and database tables verified.
-- [ ] SQL scripts reviewed and executed.
-- [ ] Data quality and referential integrity checked.
-- [ ] Revenue, discounts, COGS and gross profit reconciled.
-- [ ] Transaction counts and employee headcount verified.
-- [ ] Weighted absence rate independently checked.
-- [ ] Queries 15, 21 and 22 reviewed.
-- [ ] Python notebook executed successfully.
-- [ ] PDF report and dashboard reconciled against analytical outputs.
+Record the following when performing an independent reproduction:
 
-Only mark items complete after performing the corresponding checks.
+| Item | Result |
+|---|---|
+| Test date | |
+| SQL Server version | |
+| Python version | |
+| Package versions | |
+| Source data verified | |
+| SQL execution | |
+| Notebook execution | |
+| KPI reconciliation | |
+| Outstanding discrepancies | |
 
-## 6. Reproducibility and Limitations
+**Reproduction status:** The published report and dashboard are reference outputs. Independent reproduction should only be claimed after successfully executing the SQL workflow, running the notebook and reconciling the results.
 
-The repository provides the final analytical report, executive dashboard, SQL scripts, Python notebook and supporting documentation.
-
-Independent reproduction requires access to the original source dataset and a compatible technical environment. Database configuration, data-import details and Python dependencies must be confirmed from the original working files.
-
-Published KPI figures are reference control totals, not proof of independent reproduction. Any discrepancies should be investigated and documented before claiming successful validation.
-
----
-
-**Project Focus:** Business Intelligence | Financial Analytics | SQL | Python | Data Quality | Management Reporting
-
-**Author:** Rainee (Ruirui) Mao
-
-
+**Documentation note:** Undocumented historical environment details are explicitly disclosed rather than assumed.
 
 
