@@ -1,38 +1,42 @@
-# Mega Supermart 2025 | Business Intelligence & Financial Analytics
+# 📊 Mega Supermart 2025 | Business Intelligence & Financial Analytics
 
-**End-to-End SQL | Python | Power BI | Financial Performance Analysis**
+**SQL | Python | Power BI | Financial Performance Analysis**
 
-An integrated Business Intelligence project analysing retail financial performance, sales transactions, product profitability, discount effectiveness, store performance and workforce efficiency.
+An end-to-end Business Intelligence case study analysing retail financial performance, product profitability, discount effectiveness and workforce efficiency.
 
-This project demonstrates how financial expertise and data analytics can transform operational data into actionable business insights and management reporting.
+This project demonstrates how financial expertise and data analytics can transform operational data into actionable management insights.
 
-## 1. Project Overview
+## 🎯 1. Business Problem & Project Scope
 
-The project combines financial, commercial and workforce data to evaluate:
+**Business question:** How can management improve profitability, evaluate commercial performance and strengthen operational efficiency through data-driven analysis?
 
-- Revenue, COGS and Gross Profit
-- Product and category profitability
-- Discount effectiveness and revenue concentration
-- Store-level performance
-- Employee absenteeism and labour costs
-- Data quality and financial validation
+The 2025 analysis covers:
 
-**Objective:** Develop reliable analytical insights to support financial performance monitoring, operational efficiency and data-driven decision-making.
+- Financial performance: Revenue, COGS and gross profit.
+- Commercial performance: Products, discounts and transaction value.
+- Workforce efficiency: Employee absenteeism and labour cost exposure.
+- Data quality: Validation, reconciliation and KPI consistency.
 
-## 2. Technology Stack
+| Coverage | Result |
+|---|---:|
+| Reporting period | 2025 |
+| Transactions | 426,130 |
+| Employee records | 1,200 |
+| Currency | CAD |
 
-| Technology | Application |
-|---|---|
-| SQL | Data exploration, validation and financial analysis |
-| Python | Data analysis and visualisation |
-| Jupyter Notebook | Analytical exploration |
-| Power BI | Business intelligence and reporting |
-| Excel | Supporting analysis |
-| GitHub | Version control and documentation |
+## 🛠️ 2. My Role & Technology Stack
 
-## 3. Executive Financial Highlights
+**Role:** Independent Business Intelligence & Financial Analytics Project
 
-| KPI | Result |
+Personally conducted SQL analysis, Python visualisation, financial validation, KPI reporting and management recommendations.
+
+**Technologies:** SQL | Python | Jupyter Notebook | Power BI | Excel | GitHub
+
+## 📈 3. Executive Dashboard & Financial Highlights
+
+![Mega Supermart 2025 Executive Dashboard](Mega_Supermart_2025_Executive_Dashboard_Colour.png)
+
+| Financial & Operational KPI | Result |
 |---|---:|
 | Gross Sales | CAD 123.36M |
 | Discounts | CAD 2.24M |
@@ -41,79 +45,81 @@ The project combines financial, commercial and workforce data to evaluate:
 | Gross Profit | CAD 44.30M |
 | Gross Profit Margin | 36.58% |
 | Transactions | 426,130 |
-| Employees | 1,200 |
 | Weighted Absence Rate | 2.364% |
 | Revenue from CAD 500+ Transactions | 45.19% |
 
-### Executive Management Dashboard
+## 🔍 4. Key Findings & Business Insights
 
-![Mega Supermart 2025 Executive Dashboard](Mega_Supermart_2025_Executive_Dashboard_Colour.png)
+**1. Financial Performance**
 
-The dashboard integrates financial, commercial and workforce KPIs to support management decision-making.
+Net revenue reached CAD 121.12M, generating CAD 44.30M in gross profit at a 36.58% gross margin.
 
-**Key Management Priorities**
-- Protect gross margin and strengthen discount governance.
-- Identify high-profit product opportunities.
-- Evaluate high-value transaction segments.
-- Improve workforce efficiency and absence cost management.
+**Insight:** Monitor revenue growth alongside COGS and gross margin to protect profitability.
 
-## 4. SQL and Python Analytics
+**2. Discount Effectiveness**
 
-The project includes **22 numbered SQL analytical scripts across 21 SQL files**, covering:
+| Transaction Group | Gross Margin |
+|---|---:|
+| No discount | 37.75% |
+| High discount | 25.91% |
 
-- Data exploration and quality assurance
-- Financial performance and profitability
-- Product, category and discount analysis
-- Transaction and store performance
-- Labour costs and employee absenteeism
-- SQL result visualisation
+**Insight:** The 11.84-percentage-point margin difference warrants a review of discount policies and promotional effectiveness. This comparison does not establish causation.
 
-A supporting Jupyter Notebook provides additional analytical exploration and visualisation.
+**3. High-Value Transactions**
 
-## 5. Key Competencies Demonstrated
+Transactions of CAD 500+ contributed 45.19% of net revenue.
 
-- Advanced SQL and financial data analysis
-- Revenue, COGS and gross profit analysis
-- Financial validation and reconciliation
-- Product and commercial performance analysis
-- Python data visualisation
-- Business Intelligence and KPI reporting
-- Workforce and operational efficiency analysis
-- Management insight and data-driven decision-making
+**Insight:** Investigate high-value transaction patterns and opportunities to strengthen commercial performance.
 
-## 6. Repository Structure and Project Deliverables
+**4. Workforce Efficiency**
 
-| Deliverable | Direct Link |
+Weighted employee absence rate was 2.364%, with estimated absence-related labour cost exposure of approximately CAD 1.17M.
+
+**Insight:** Review absence patterns, workforce coverage and associated labour costs.
+
+## 💡 5. Management Recommendations
+
+| Area | Recommended Action |
 |---|---|
-| Final BI Report | [View PDF](01_Mega_Supermart_2025_Improved_Final_BI_Report.pdf) |
-| Executive Dashboard | [View Dashboard](Mega_Supermart_2025_Executive_Dashboard_Colour.png) |
-| SQL Analytical Scripts | [Explore SQL Folder](02_SQL_Analysis/) |
-| Jupyter Notebook | [View Notebook](02_SQL_Analysis/Mega_Supermart_SQL_Visualisations.ipynb) |
+| Financial performance | Monitor gross margin and COGS |
+| Discount governance | Review promotional thresholds and margin impact |
+| Commercial performance | Investigate high-value transaction segments |
+| Workforce efficiency | Review absence patterns and labour cost exposure |
+| Data governance | Maintain KPI consistency and financial reconciliation |
 
-```text
-Mega-Supermart-2025-BI-Analytics/
-│
-├── 01_Mega_Supermart_2025_Improved_Final_BI_Report.pdf
-├── Mega_Supermart_2025_Executive_Dashboard_Colour.png
-├── 02_SQL_Analysis/
-│   ├── 01–22_Numbered_SQL_Scripts.sql
-│   └── Mega_Supermart_SQL_Visualisations.ipynb
-│
-└── README.md
-```
+*Recommendations are proposed actions, not claims of implemented improvements or realised savings.*
 
-## 7. Professional Relevance
+## ⚙️ 6. Analytical Methods & Technical Deliverables
 
-An independent portfolio project demonstrating the integration of senior financial management expertise with practical data analytics and Business Intelligence capabilities.
+- **SQL:** 22 numbered analytical queries covering financial performance, profitability, discounts, transactions and workforce efficiency.
+- **Python:** Analytical exploration and data visualisation using Jupyter Notebook.
+- **Financial validation:** Separate aggregation of sales and labour data, followed by reconciliation against dashboard KPIs.
+- **Reporting:** Consolidated financial and operational insights through an executive dashboard and final BI report.
 
-**Core Competencies:**  
-FP&A | Financial Analysis | Business Analysis | SQL | Python | Power BI | Data Visualisation | Financial Reporting | Business Intelligence
+## ⚠️ 7. Limitations
+
+- Findings reflect the available 2025 dataset and its assumptions.
+- Descriptive comparisons do not establish causation.
+- Labour cost exposure is an estimate, not verified payroll savings.
+- Recommendations require further operational validation before implementation.
+
+## 📁 8. Repository Deliverables
+
+| Deliverable | Access |
+|---|---|
+| Final BI Report | [📄 View PDF](01_Mega_Supermart_2025_Improved_Final_BI_Report.pdf) |
+| Executive Dashboard | [📊 View Dashboard](Mega_Supermart_2025_Executive_Dashboard_Colour.png) |
+| SQL Analytical Scripts | [💻 Explore SQL](02_SQL_Analysis/) |
+| Jupyter Notebook | [🐍 View Notebook](02_SQL_Analysis/Mega_Supermart_SQL_Visualisations.ipynb) |
+
+## 🚀 9. Professional Competencies
+
+**FP&A | Financial Analysis | Business Analysis | SQL | Python | Power BI | Data Visualisation | Financial Reporting | Business Intelligence**
 
 ---
 
-### Project Repository
+### 🔗 Project Repository
 
-[**GitHub – Mega Supermart 2025 | Business Intelligence & Financial Analytics**](https://github.com/rrmao-tech/Mega-Supermart-2025-BI-Analytics)
+[**Mega Supermart 2025 – Business Intelligence & Financial Analytics**](https://github.com/rrmao-tech/Mega-Supermart-2025-BI-Analytics)
 
-*An independent portfolio project showcasing end-to-end financial analytics, technical capabilities and management-focused business insights.*
-
+*An independent portfolio case study integrating financial management expertise, technical data analytics and management-focused business intelligence.*
